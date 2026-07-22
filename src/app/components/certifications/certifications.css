@@ -1,0 +1,165 @@
+/* =========================
+   SECTION
+========================= */
+
+.certifications{
+  padding:50px 0;
+}
+
+/* =========================
+   SUBTITLE
+========================= */
+
+.subtitle{
+  text-align:center;
+  color:#cbd5e1;
+  margin-top:-40px;
+  margin-bottom:60px;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.cert-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:30px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.cert-card{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(15px);
+  border-radius:20px;
+  padding:30px;
+  border:1px solid rgba(255,255,255,0.08);
+  position:relative;
+  overflow:hidden;
+  transition:0.4s;
+}
+
+/* glow sweep */
+.cert-card::before{
+  content:"";
+  position:absolute;
+  width:100%;
+  height:100%;
+  top:0;
+  left:-100%;
+  background:linear-gradient(120deg,transparent,rgba(255,255,255,0.08),transparent);
+  transition:0.6s;
+}
+
+.cert-card:hover::before{
+  left:100%;
+}
+
+.cert-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 25px 60px rgba(0,0,0,0.4);
+}
+
+/* =========================
+   BADGE
+========================= */
+
+.badge{
+  font-size:40px;
+  margin-bottom:15px;
+  animation:float 4s ease-in-out infinite;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.cert-card h3{
+  color:white;
+  margin-bottom:8px;
+}
+
+.org{
+  color:#8b5cf6;
+  margin-bottom:6px;
+}
+
+.date,
+.description{
+  color:#cbd5e1;
+  font-size:14px;
+  margin-bottom:5px;
+}
+
+.certificate-image {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  border-radius: 10px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.certificate-image:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.verify{
+  margin-top:15px;
+  padding:10px 18px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(45deg,#3b82f6,#9333ea,#ec4899);
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.buttons {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.contact-btn {
+  padding: 15px 40px;
+  border-radius: 50px;
+  border: 2px solid #8b5cf6;
+  color: white;
+  font-weight: 600;
+  transition: 0.4s;
+}
+
+.verify:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 25px rgba(147,51,234,0.4);
+}
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes float{
+  0%{ transform:translateY(0); }
+  50%{ transform:translateY(-6px); }
+  100%{ transform:translateY(0); }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+  .cert-grid{
+    grid-template-columns:1fr;
+  }
+}

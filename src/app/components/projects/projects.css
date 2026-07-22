@@ -1,0 +1,157 @@
+/* =========================
+   SECTION
+========================= */
+
+.projects{
+  padding:50px 0;
+}
+
+/* =========================
+   SUBTITLE
+========================= */
+
+.subtitle{
+  text-align:center;
+  color:#cbd5e1;
+  margin-top:-40px;
+  margin-bottom:40px;
+}
+
+/* =========================
+   FILTERS
+========================= */
+
+.filters{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  margin-bottom:50px;
+  flex-wrap:wrap;
+}
+
+.filters button{
+  padding:10px 20px;
+  border:none;
+  border-radius:30px;
+  background:rgba(255,255,255,0.05);
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+  backdrop-filter:blur(10px);
+}
+
+.filters button:hover,
+.filters button.active{
+  background:linear-gradient(45deg,#3b82f6,#9333ea,#ec4899);
+  transform:translateY(-3px);
+}
+
+/* =========================
+   GRID
+========================= */
+
+.project-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.project-card{
+  background:rgba(255,255,255,0.05);
+  border-radius:20px;
+  overflow:hidden;
+  backdrop-filter:blur(15px);
+  border:1px solid rgba(255,255,255,0.08);
+  transition:0.4s;
+  transform-style:preserve-3d;
+}
+
+/*.project-card:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:0 25px 60px rgba(0,0,0,0.4);
+}*/
+
+.project-card:hover{
+  transform:perspective(1000px) rotateX(5deg) rotateY(-5deg) scale(1.05);
+}
+
+/* IMAGE */
+.image img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+/* CONTENT */
+.content{
+  padding:20px;
+}
+
+.content h3{
+  color:white;
+  margin-bottom:10px;
+}
+
+.content p{
+  color:#cbd5e1;
+  font-size:14px;
+  margin-bottom:15px;
+}
+
+/* TAGS */
+.tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-bottom:15px;
+}
+
+.tags span{
+  font-size:12px;
+  padding:5px 10px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.08);
+  color:#e2e8f0;
+}
+
+/* BUTTONS */
+.buttons{
+  display:flex;
+  gap:10px;
+}
+
+.buttons a{
+  flex:1;
+  text-align:center;
+  padding:10px;
+  border-radius:10px;
+  text-decoration:none;
+  color:white;
+  font-size:14px;
+  background:linear-gradient(45deg,#3b82f6,#9333ea,#ec4899);
+  transition:0.3s;
+}
+
+.buttons a:hover{
+  transform:translateY(-3px);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1000px){
+  .project-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:700px){
+  .project-grid{
+    grid-template-columns:1fr;
+  }
+}

@@ -1,0 +1,28 @@
+<section id="blog" class="blog">
+  <div class="container">
+    <h2 class="section-title">My <span>Blog</span></h2>
+
+    <p class="subtitle">Thoughts, tutorials, and insights about web development</p>
+
+    <div class="blog-grid">
+      <div class="blog-card" *ngFor="let b of blogs">
+        <div class="image">
+          <img [src]="b.image" alt="blog" />
+        </div>
+
+        <div class="content">
+          <div class="meta">
+            <span>{{ b.date }}</span>
+            <span>{{ b.readTime }}</span>
+          </div>
+
+          <h3>{{ b.title }}</h3>
+
+          <p>{{ b.excerpt }}</p>
+
+          <button>Read More</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

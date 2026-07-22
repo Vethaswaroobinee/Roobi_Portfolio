@@ -1,0 +1,12 @@
+<section id="social" class="social">
+  <div class="container">
+    <h2 class="section-title">Connect With <span>Me</span></h2>
+
+    <div class="social-grid">
+      <a (click)="trackSocial()" href="s.url"></a>
+      <a *ngFor="let s of links" [href]="s.url" target="_blank" class="social-card">
+        <i [class]="s.icon"></i>
+      </a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,19 @@
+<section id="what-i-do" class="services">
+  <div class="container">
+    <h2 class="section-title">What I <span>Do</span></h2>
+
+    <p class="subtitle">I help build modern, scalable, and high-performance web applications.</p>
+
+    <div class="services-grid">
+      <div class="service-card" *ngFor="let s of services">
+        <div class="icon">
+          <i [class]="s.icon"></i>
+        </div>
+
+        <h3>{{ s.title }}</h3>
+
+        <p>{{ s.desc }}</p>
+      </div>
+    </div>
+  </div>
+</section>

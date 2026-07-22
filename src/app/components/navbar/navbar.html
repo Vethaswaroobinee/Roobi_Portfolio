@@ -1,0 +1,24 @@
+<nav class="navbar" [class.scrolled]="scrolled">
+  <div class="container nav-container">
+    <div class="logo"><span class="gradient">My</span> Portfolio</div>
+    <div class="" menu [class.active]="mobileMenu">
+      <!--<a *ngFor="let item of navItems" [href]="item.link" (click)="closeMenu()">
+        {{ item.title }}
+      </a>-->
+      <ul [class.active]="mobileMenu">
+        <li *ngFor="let item of navItems">
+          <a [href]="item.link" (click)="closeMenu()">
+            {{ item.title }}
+          </a>
+        </li>
+      </ul>
+
+      <!--<a href="#footer" class="hire-btn"> Hire Me </a>-->
+    </div>
+    <div class="hamburger" (click)="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>

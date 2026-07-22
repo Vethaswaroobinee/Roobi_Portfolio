@@ -1,0 +1,23 @@
+<section id="education" class="education">
+  <div class="container">
+    <h2 class="section-title">My <span>Education</span></h2>
+
+    <div class="edu-timeline">
+      <div class="edu-item" *ngFor="let edu of educationList">
+        <!-- DOT -->
+        <div class="edu-dot"></div>
+
+        <!-- CARD -->
+        <div class="edu-card">
+          <h3>{{ edu.degree }}</h3>
+
+          <h4>{{ edu.institution }}</h4>
+
+          <span class="duration">{{ edu.duration }}</span>
+
+          <p class="cgpa">CGPA: {{ edu.cgpa }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

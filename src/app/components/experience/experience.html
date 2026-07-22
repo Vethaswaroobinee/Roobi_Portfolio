@@ -1,0 +1,23 @@
+<section id="experience" class="experience">
+  <div class="container">
+    <h2 class="section-title">My <span>Experience</span></h2>
+
+    <div class="timeline">
+      <div class="timeline-item" *ngFor="let exp of experiences">
+        <!-- DOT -->
+        <div class="dot"></div>
+
+        <!-- CARD -->
+        <div class="content">
+          <h3>{{ exp.role }}</h3>
+
+          <h4>{{ exp.company }}</h4>
+
+          <span class="duration">{{ exp.duration }}</span>
+
+          <p>{{ exp.description }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

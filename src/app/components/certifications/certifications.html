@@ -1,0 +1,43 @@
+<section id="certifications" class="certifications">
+  <div class="container">
+    <h2 class="section-title">My <span>Certifications</span></h2>
+
+    <p class="subtitle">
+      Professional certifications and achievements I’ve earned along my journey
+    </p>
+
+    <div class="cert-grid">
+      <div class="cert-card" *ngFor="let cert of certifications">
+        <!-- BADGE ICON -->
+        <div class="badge">🏅</div>
+
+        <h3>{{ cert.title }}</h3>
+
+        <p class="org">{{ cert.organization }}</p>
+
+        <p class="date">Issued: {{ cert.date }}</p>
+
+        <p class="description">Description: {{ cert.description }}</p>
+
+        <div class="buttons" *ngIf="cert.showActions !== false">
+
+          <a
+            class="verify"
+            [href]="cert.image"
+            target="_blank">
+            View Certificate
+          </a>
+
+          <a
+            class="verify"
+            [href]="cert.image"
+            download>
+            Download Certificate
+          </a>
+
+        </div>
+        <!--<button class="verify">Verify Credential</button>-->
+      </div>
+    </div>
+  </div>
+</section>

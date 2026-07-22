@@ -1,0 +1,123 @@
+/* =========================
+   SECTION
+========================= */
+
+.skills{
+  padding:50px 0;
+}
+
+/* =========================
+   SUBTITLE
+========================= */
+
+.subtitle{
+  text-align:center;
+  color:#cbd5e1;
+  margin-top:-40px;
+  margin-bottom:60px;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.skills-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.skill-card{
+  background:rgba(255,255,255,0.05);
+  border-radius:20px;
+  padding:30px;
+  backdrop-filter:blur(15px);
+  border:1px solid rgba(255,255,255,0.08);
+  transition:0.4s;
+}
+
+.skill-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 20px 50px rgba(0,0,0,0.4);
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.skill-card h3{
+  text-align:center;
+  margin-bottom:25px;
+  color:white;
+  font-size:22px;
+}
+
+/* =========================
+   SKILL ITEM
+========================= */
+
+.skill{
+  margin-bottom:20px;
+}
+
+.skill-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:8px;
+  color:#e2e8f0;
+  font-size:14px;
+}
+
+.skill-header i{
+  margin-right:8px;
+  color:#8b5cf6;
+}
+
+.percent{
+  color:#60a5fa;
+}
+
+/* =========================
+   BAR
+========================= */
+
+.bar{
+  width:100%;
+  height:10px;
+  background:rgba(255,255,255,0.08);
+  border-radius:20px;
+  overflow:hidden;
+  position:relative;
+}
+
+.fill{
+  height:100%;
+  width:0;
+  border-radius:20px;
+  background:linear-gradient(90deg,#3b82f6,#9333ea,#ec4899);
+  animation:fillBar 2s ease forwards;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes fillBar{
+  from{ width:0; }
+  to{ width:100%; }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1000px){
+  .skills-grid{
+    grid-template-columns:1fr;
+  }
+}

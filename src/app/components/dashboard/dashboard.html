@@ -1,0 +1,76 @@
+<section class="dashboard reveal" id="dashboard">
+  <div class="container">
+    <div class="dashboard-header">
+      <h2 class="section-title">
+        Analytics <span>Dashboard</span>
+      </h2>
+      <button
+        class="reset-btn"
+        (click)="resetAnalytics()">
+        <i class="fas fa-rotate-left"></i>
+        Reset
+      </button>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <i class="fas fa-eye"></i>
+        <h3>Total Visits</h3>
+        <p>{{ stats.visits }}</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-folder-open"></i>
+        <h3>Project Clicks</h3>
+        <p>{{ stats.projectClicks }}</p>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-share-nodes"></i>
+        <h3>Social Clicks</h3>
+        <p>{{ stats.socialClicks }}</p>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-file-arrow-down"></i>
+        <h3>Resume Downloads</h3>
+        <p>{{ stats.resumeDownloads }}</p>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-envelope"></i>
+        <h3>Email Clicks</h3>
+        <p>{{ stats.emailClicks }}</p>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-phone"></i>
+        <h3>Phone Clicks</h3>
+        <p>{{ stats.phoneClicks }}</p>
+      </div>
+
+      <div class="card">
+        <i class="fab fa-github"></i>
+        <h3>GitHub Clicks</h3>
+        <p>{{ stats.githubClicks }}</p>
+      </div>
+
+      <div class="card">
+        <i class="fab fa-linkedin"></i>
+        <h3>LinkedIn Clicks</h3>
+        <p>{{ stats.linkedinClicks }}</p>
+      </div>
+
+      <div class="card full-width">
+        <i class="fas fa-clock"></i>
+        <h3>Last Visit</h3>
+
+        <p *ngIf="stats.lastVisit; else noVisit">
+          {{ stats.lastVisit | date:'dd MMM yyyy, h:mm a' }}
+        </p>
+
+        <ng-template #noVisit>
+          <p>Never</p>
+        </ng-template>
+      </div>
+    </div>
+  </div>
+</section>

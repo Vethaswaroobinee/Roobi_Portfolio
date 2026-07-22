@@ -1,0 +1,46 @@
+<section id="projects" class="projects">
+  <div class="container">
+    <h2 class="section-title">My <span>Projects</span></h2>
+
+    <p class="subtitle">A selection of projects I've built using modern web technologies</p>
+
+    <!-- FILTER BUTTONS -->
+    <div class="filters">
+      <button (click)="filter('all')" [class.active]="selectedCategory === 'all'">All</button>
+      <button (click)="filter('frontend')" [class.active]="selectedCategory === 'frontend'">
+        Frontend
+      </button>
+      <button (click)="filter('fullstack')" [class.active]="selectedCategory === 'fullstack'">
+        Full Stack
+      </button>
+    </div>
+
+    <!-- PROJECT GRID -->
+    <div class="project-grid">
+      <div class="project-card" *ngFor="let p of filteredProjects">
+        <div class="image">
+          <img [src]="p.image" alt="project" />
+        </div>
+
+        <div class="content">
+          <h3>{{ p.title }}</h3>
+
+          <p>{{ p.description }}</p>
+
+          <!-- TAGS -->
+          <div class="tags">
+            <span *ngFor="let t of p.technologies">{{ t }}</span>
+          </div>
+
+          <!-- BUTTONS -->
+          <div class="buttons">
+            <a (click)="trackProject()" href="#">GitHub</a>
+            <a [href]="p.github" target="_blank">GitHub</a>
+
+            <a [href]="p.demo" target="_blank">Live Demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,60 @@
+<section id="skills" class="skills">
+  <div class="container">
+    <h2 class="section-title">My <span>Skills</span></h2>
+
+    <p class="subtitle">Technologies and tools I use to build modern applications</p>
+
+    <div class="skills-grid">
+      <!-- FRONTEND -->
+      <div class="skill-card">
+        <h3>Frontend</h3>
+
+        <div class="skill" *ngFor="let s of frontend">
+          <div class="skill-header">
+            <i [class]="s.icon"></i>
+            <span>{{ s.name }}</span>
+            <span class="percent">{{ s.level }}%</span>
+          </div>
+
+          <div class="bar">
+            <div class="fill" [style.width.%]="s.level"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BACKEND -->
+      <div class="skill-card">
+        <h3>Backend</h3>
+
+        <div class="skill" *ngFor="let s of backend">
+          <div class="skill-header">
+            <i [class]="s.icon"></i>
+            <span>{{ s.name }}</span>
+            <span class="percent">{{ s.level }}%</span>
+          </div>
+
+          <div class="bar">
+            <div class="fill" [style.width.%]="s.level"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOOLS -->
+      <div class="skill-card">
+        <h3>Tools</h3>
+
+        <div class="skill" *ngFor="let s of tools">
+          <div class="skill-header">
+            <i [class]="s.icon"></i>
+            <span>{{ s.name }}</span>
+            <span class="percent">{{ s.level }}%</span>
+          </div>
+
+          <div class="bar">
+            <div class="fill" [style.width.%]="s.level"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

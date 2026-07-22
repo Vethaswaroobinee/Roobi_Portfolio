@@ -1,0 +1,41 @@
+<section id="about" class="about">
+  <!-- Glow Background -->
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="container about-container">
+    <!-- LEFT IMAGE -->
+    <div class="about-image">
+      <div class="image-box">
+        <img src="assets/images/Roobi.png" alt="Profile" />
+      </div>
+    </div>
+    <!-- RIGHT CONTENT -->
+    <div class="about-content reveal">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <p class="intro">
+        I am a passionate software developer who loves building modern, responsive and visually
+        engaging web applications. I specialize in Angular and enjoy turning complex problems into
+        simple, beautiful solutions.
+      </p>
+
+      <!-- INFO GRID -->
+      <div class="info-grid">
+        <div class="info-card" *ngFor="let item of info">
+          <h4>{{ item.label }}</h4>
+          <p>{{ item.value }}</p>
+        </div>
+      </div>
+
+      <!-- HIGHLIGHTS -->
+      <div class="highlights">
+        <h3>What I Excel At</h3>
+
+        <div class="tags">
+          <span *ngFor="let h of highlights">
+            {{ h }}
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
